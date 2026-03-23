@@ -1,0 +1,20 @@
+{
+  "files.associations": {
+    "*.go": "go"
+  },
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "go.useLanguageServer": true,
+  "go.formatTool": "gofmt",
+  "go.lintTool": "staticcheck",
+  "gopls": {
+    "ui.semanticTokens": true,
+    "gofumpt": false,
+    "staticcheck": true
+  }
+}

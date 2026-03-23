@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Go
+bin/
+vendor/
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Docker
+postgres_data/
